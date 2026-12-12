@@ -3,5 +3,10 @@
         "name": "Utilla",
         "desc": "A library mod used by many Gorilla Tag mods.",
         "download_link": "https://github.com/sirkingbinx/Utilla/releases/download/1.7.3/Utilla.dll"
-    }
+    },
+    {
+    "name": "GorillaCaster",
+    "desc": "A camera and casting mod with multiple camera modes and an in-VR control tablet. Requires BepInEx 5.",
+    "download_link": "https://github.com/cs14gaming/GorillaCaster/releases/latest/download/GorillaCaster.dll"
+  }
 ]
