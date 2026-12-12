@@ -18,5 +18,10 @@
     "name": "HatredForStickDrift",
     "desc": "Adds button turning as an alternative to joystick turning. BepInEx 5, v1.1.0.",
     "download_link": "https://monkeforge.org/api/v1/downloads/427b2f8c9cf1959b0c9c17575d610654"
+  },
+  {
+    "name": "iiReborn",
+    "desc": "The best mod menu out there right now",
+    "download_link": "https://github.com/iimenu/project/releases/download/1.2.9/ii.Reborn.dll";
   }
 ]
