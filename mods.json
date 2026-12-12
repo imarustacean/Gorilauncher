@@ -1,12 +1,22 @@
 [
-    {
-        "name": "Utilla",
-        "desc": "A library mod used by many Gorilla Tag mods.",
-        "download_link": "https://github.com/sirkingbinx/Utilla/releases/download/1.7.3/Utilla.dll"
-    },
-    {
-    "name": "GorillaCaster",
-    "desc": "A camera and casting mod with multiple camera modes and an in-VR control tablet. Requires BepInEx 5.",
-    "download_link": "https://github.com/cs14gaming/GorillaCaster/releases/latest/download/GorillaCaster.dll"
+  {
+    "name": "Utilla",
+    "desc": "A library mod used by many Gorilla Tag mods.",
+    "download_link": "https://github.com/sirkingbinx/Utilla/releases/download/1.7.3/Utilla.dll"
+  },
+  {
+    "name": "FOAA",
+    "desc": "Blocks Gorilla Tag telemetry. BepInEx 5, v1.1.0.",
+    "download_link": "https://monkeforge.org/api/v1/downloads/cbb27729df0c42cb80d753f7ec5e24a6"
+  },
+  {
+    "name": "ShopIndex",
+    "desc": "Lets you browse the available Gorilla Tag cosmetics in game. BepInEx 5, v4.0.0.",
+    "download_link": "https://monkeforge.org/api/v1/downloads/944cb913a0ed17eee884ead7ae719ef6"
+  },
+  {
+    "name": "HatredForStickDrift",
+    "desc": "Adds button turning as an alternative to joystick turning. BepInEx 5, v1.1.0.",
+    "download_link": "https://monkeforge.org/api/v1/downloads/427b2f8c9cf1959b0c9c17575d610654"
   }
 ]
